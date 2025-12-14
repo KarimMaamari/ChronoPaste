@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChronoPaste — Time Travel for Your Clipboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-neutral-950 text-neutral-100 font-sans">
+    <!-- Hero Section -->
+    <section class="min-h-screen flex flex-col items-center justify-center text-center px-4">
+      <h1 class="text-5xl md:text-6xl font-bold mb-4">Paste from Yesterday</h1>
+      <p class="text-lg md:text-xl text-neutral-400 max-w-2xl mb-8">
+        ChronoPaste remembers <span class="text-teal-400">when</span> you copied something —
+        so you can find it again in seconds. 100% offline. Time-aware clipboard history for
+        Windows, macOS, and Linux.
+      </p>
+      <a
+        href="#signup"
+        class="bg-teal-500 hover:bg-teal-400 text-neutral-950 font-semibold px-6 py-3 rounded-lg transition"
+        >Join the Beta</a
+      >
+      <p class="text-sm text-neutral-500 mt-3">Launching Q1 2026</p>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-20 bg-neutral-900 text-center px-6">
+      <h2 class="text-3xl font-semibold mb-6">How it Works</h2>
+      <div class="max-w-3xl mx-auto text-neutral-400 space-y-4">
+        <p>Every time you copy, ChronoPaste quietly saves it with a timestamp.</p>
+        <p>
+          When you need it again, press <span class="text-teal-400">Ctrl + Shift + V</span> to
+          browse your clipboard by time — Today, Yesterday, or Last Week.
+        </p>
+      </div>
+
+      <div class="mt-12 grid md:grid-cols-3 gap-8 text-left max-w-4xl mx-auto">
+        <div class="p-6 rounded-xl bg-neutral-800/60 border border-neutral-700">
+          <p class="text-teal-400 mb-2">1️⃣ Copy</p>
+          <p class="text-neutral-300">ChronoPaste logs the item automatically.</p>
+        </div>
+        <div class="p-6 rounded-xl bg-neutral-800/60 border border-neutral-700">
+          <p class="text-teal-400 mb-2">2️⃣ Filter</p>
+          <p class="text-neutral-300">Open overlay → choose a time range or keyword.</p>
+        </div>
+        <div class="p-6 rounded-xl bg-neutral-800/60 border border-neutral-700">
+          <p class="text-teal-400 mb-2">3️⃣ Paste</p>
+          <p class="text-neutral-300">Click to instantly re-insert the snippet anywhere.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-20 px-6 text-center">
+      <h2 class="text-3xl font-semibold mb-10">Features that Matter</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        <div class="bg-neutral-900 border border-neutral-800 p-6 rounded-xl">
+          <h3 class="text-teal-400 mb-2">🕒 Time-Based Recall</h3>
+          <p class="text-neutral-400">
+            Search your clipboard by when you copied it — not just what it was.
+          </p>
+        </div>
+        <div class="bg-neutral-900 border border-neutral-800 p-6 rounded-xl">
+          <h3 class="text-teal-400 mb-2">🔍 Smart Search</h3>
+          <p class="text-neutral-400">Find snippets by app, keyword, or time window.</p>
+        </div>
+        <div class="bg-neutral-900 border border-neutral-800 p-6 rounded-xl">
+          <h3 class="text-teal-400 mb-2">🔒 Offline & Private</h3>
+          <p class="text-neutral-400">Your data never leaves your device — encrypted locally.</p>
+        </div>
+        <div class="bg-neutral-900 border border-neutral-800 p-6 rounded-xl">
+          <h3 class="text-teal-400 mb-2">⚡ Lightweight</h3>
+          <p class="text-neutral-400">
+            Runs silently in your tray; consumes almost no resources.
+          </p>
+        </div>
+        <div class="bg-neutral-900 border border-neutral-800 p-6 rounded-xl">
+          <h3 class="text-teal-400 mb-2">🧠 Context Aware</h3>
+          <p class="text-neutral-400">
+            Know which app or window each copy came from for instant recall.
+          </p>
+        </div>
+        <div class="bg-neutral-900 border border-neutral-800 p-6 rounded-xl">
+          <h3 class="text-teal-400 mb-2">🧭 Hotkey Overlay</h3>
+          <p class="text-neutral-400">
+            Press <code>Ctrl + Shift + V</code> anywhere to time-travel your clipboard.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy -->
+    <section class="py-16 bg-neutral-900 text-center px-6">
+      <h2 class="text-3xl font-semibold mb-6">Privacy Promise</h2>
+      <p class="max-w-3xl mx-auto text-neutral-400">
+        ChronoPaste works entirely offline. No servers, no analytics, no tracking.
+        Your clipboard history lives securely on your device — and nowhere else.
+      </p>
+    </section>
+
+    <!-- Signup -->
+    <section id="signup" class="py-20 text-center px-6">
+      <h2 class="text-3xl font-semibold mb-6">Join the Beta</h2>
+      <p class="text-neutral-400 mb-6">
+        Get early access and a free lifetime Pro license when ChronoPaste launches.
+      </p>
+
+      <form
+        action="https://formspree.io/f/yourFormID"
+        method="POST"
+        class="max-w-md mx-auto flex flex-col sm:flex-row gap-3 justify-center"
+      >
+        <input
+          type="email"
+          name="email"
+          placeholder="your@email.com"
+          required
+          class="flex-1 rounded-lg px-4 py-3 text-neutral-900 focus:outline-none"
+        />
+        <button
+          type="submit"
+          class="bg-teal-500 hover:bg-teal-400 text-neutral-950 font-semibold px-6 py-3 rounded-lg transition"
+        >
+          Get Early Access
+        </button>
+      </form>
+
+      <p class="text-xs text-neutral-500 mt-4">
+        No spam. Just one email when the beta is ready.
+      </p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 text-center text-neutral-500 text-sm border-t border-neutral-800">
+      <p>© 2025 ChronoPaste — Your clipboard, organized in time.</p>
+    </footer>
+  </body>
+</html>
+
